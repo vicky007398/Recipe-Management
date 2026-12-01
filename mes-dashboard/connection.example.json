@@ -1,0 +1,10 @@
+{
+  "host": "YOUR_MES_SQL_SERVER",
+  "port": 1433,
+  "database": "YLMES_RS",
+  "username": "YOUR_READ_ONLY_USERNAME",
+  "password": "",
+  "trust_server_certificate": false,
+  "schema": "dbo",
+  "table": "POR_LOT_COLLECT"
+}
