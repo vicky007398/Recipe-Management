@@ -1,0 +1,4 @@
+connection.local.json
+__pycache__/
+.venv/
+.env
